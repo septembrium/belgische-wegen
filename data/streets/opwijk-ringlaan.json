@@ -1,0 +1,275 @@
+{
+  "id": "opwijk-ringlaan",
+  "name": "Ringlaan",
+  "municipality": "Opwijk",
+  "postcode": "1745",
+  "osmName": "Ringlaan",
+  "fallbackCenter": [50.967, 4.183],
+  "summary": "Een verkeersbaan uit 1963–'64 die dwars door de oude akkers van de Brugkouter werd getrokken. De brouwerij en het kerkhof waren er al eerder; de straat kwam naar hen toe. Vandaag staat het gemeentehuis er, in de vroegere villa van de brouwer.",
+  "updated": "2026-12-10",
+  "places": {
+    "gemeentehuis": {"label": "Gemeentehuis (GAC II), de 'villa'", "street": "Ringlaan", "number": "20"},
+    "frituur": {"label": "Frituur De Ring", "street": "Ringlaan", "number": "19"},
+    "brouwerij": {"label": "Vroegere brouwerij De Smedt / Affligem (hoek Fabriekstraat)", "street": "Ringlaan", "number": "67", "approximate": true},
+    "meubelen-theo": {"label": "Site 'Meubelen Theo'", "street": "Ringlaan", "number": "68"}
+  },
+  "events": [
+    {
+      "id": "brugkouter-1515",
+      "year": 1515,
+      "dateLabel": "1515",
+      "title": "De Brugkouter staat al op papier",
+      "text": "Het land waar de Ringlaan later door loopt, heet de Brugkouter (ook Broekkouter): de gemeenschappelijke akker van de verdwenen parochie Reigarsbrugge. In 1515 duikt hij op als 'den Bruckouter'. Ook de naam De Doelen, op de latere hoek met de Marktstraat, is dan al bekend.",
+      "certainty": "bevestigd",
+      "sources": [
+        {"title": "Archeologische en monumentenwandeling Opwijk-centrum", "publisher": "Heemkring Opwijk-Mazenzele", "url": "https://www.heemkringopwijk.net/HOM-alg/wan/1999.htm", "accessed": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "ferraris",
+      "year": 1777,
+      "dateLabel": "1771–1778",
+      "type": "kaart",
+      "layer": "ferraris",
+      "title": "Kaartmoment: Ferraris",
+      "text": "De eerste nauwkeurige kaart van de streek. Zet de laag aan en zoek de straat: die is er nog niet. Wat je ziet, zijn akkers, de Asbeek en de oude dorpskern.",
+      "certainty": "kaart",
+      "sources": [
+        {"title": "Raadpleegdienst historische cartografie (WMS)", "publisher": "Digitaal Vlaanderen", "url": "https://www.vlaanderen.be/datavindplaats/catalogus/raadpleegdienst-voor-historische-cartografie", "accessed": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "atlas-buurtwegen",
+      "year": 1841,
+      "dateLabel": "ca. 1841",
+      "type": "kaart",
+      "layer": "abw",
+      "title": "Kaartmoment: Atlas der Buurtwegen",
+      "text": "Elke gemeente moest haar buurt- en voetwegen in kaart brengen. Interessant om te zien welke oude paden de latere Ringlaan kruist of opslokt.",
+      "certainty": "kaart",
+      "sources": [
+        {"title": "Atlas der Buurtwegen", "publisher": "Digitaal Vlaanderen / provincies", "url": "https://www.vlaanderen.be/datavindplaats/catalogus/atlas-der-buurtwegen", "accessed": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "popp",
+      "year": 1860,
+      "dateLabel": "1842–1879",
+      "type": "kaart",
+      "layer": "popp",
+      "title": "Kaartmoment: Popp",
+      "text": "Kadasterplannen met perceelgrenzen. Handig om te zien hoe de Brugkouter verkaveld was, lang voor er een straat door kwam.",
+      "certainty": "kaart",
+      "sources": [
+        {"title": "Popp, Atlas cadastrale parcellaire de la Belgique, 1842–1879", "publisher": "Digitaal Vlaanderen / KBR", "url": "https://www.vlaanderen.be/datavindplaats/catalogus/popp-atlas-cadastrale-parcellaire-de-la-belgique-1842-1879", "accessed": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "villa-wijnants",
+      "year": 1908,
+      "dateLabel": "1908",
+      "title": "Villa Wijnants op De Doelen",
+      "text": "Notaris Wijnants kocht het perceel De Doelen van de kerk en liet er in 1908 een villa bouwen, op de latere hoek van Marktstraat en Ringlaan. Vanaf 1959 gebruikte de Rijksbasisschool het hele domein; vandaag is dat de Gemeenschapsschool.",
+      "certainty": "bevestigd",
+      "sources": [
+        {"title": "Archeologische en monumentenwandeling Opwijk-centrum", "publisher": "Heemkring Opwijk-Mazenzele", "url": "https://www.heemkringopwijk.net/HOM-alg/wan/1999.htm", "accessed": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "brouwerij-1935",
+      "year": 1935,
+      "dateLabel": "1935",
+      "title": "Brouwerij De Smedt begint te brouwen",
+      "text": "Op de site die vandaag op de hoek van Ringlaan en Fabriekstraat ligt, wordt vanaf 1935 bier gebrouwen door Brouwerij De Smedt. De straat zelf bestaat dan nog niet.",
+      "place": "brouwerij",
+      "certainty": "bevestigd",
+      "sources": [
+        {"title": "Oude Affligem-brouwerij in Opwijk wordt woon- en winkelproject Op-Ale", "publisher": "VRT NWS", "url": "https://www.vrt.be/vrtnws/nl/2026/09/21/vergunning-voor-op-ale-definitief-verkoop-op-oude-brouwerijsite/", "accessed": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "kerkhof-1936",
+      "year": 1936,
+      "dateLabel": "1936",
+      "title": "Het nieuwe kerkhof",
+      "text": "Het nieuwe kerkhof aan de huidige Ringlaan wordt in gebruik genomen; het oude kerkhof bij de kerk wordt niet meer gebruikt als begraafplaats. Het oorlogsmonument voor 1914–18, ingehuldigd in 1920 op de Singel, verhuist later naar de ingang van dit kerkhof.",
+      "certainty": "bevestigd",
+      "sources": [
+        {"title": "Archeologische en monumentenwandeling Opwijk-centrum", "publisher": "Heemkring Opwijk-Mazenzele", "url": "https://www.heemkringopwijk.net/HOM-alg/wan/1999.htm", "accessed": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "villa-brouwer-1960",
+      "year": 1960,
+      "dateLabel": "1960",
+      "title": "De brouwer bouwt een villa",
+      "text": "Brouwer Hubert De Smedt laat een woonhuis bouwen: de 'villa' die later het gemeentehuis wordt.",
+      "place": "gemeentehuis",
+      "certainty": "bevestigd",
+      "sources": [
+        {"title": "Infoblad april–mei 2016: Gemeente en OCMW onder 1 dak", "publisher": "Gemeente Opwijk", "url": "https://www.opwijk.be/sites/default/files/2025-02/2016-04-infoblad-april.pdf", "accessed": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "aanleg-1963",
+      "year": 1963,
+      "dateLabel": "1963–1964",
+      "title": "De Ringlaan wordt aangelegd",
+      "text": "Een nieuwe verkeersbaan wordt dwars door de Brugkouter en 'den Bocht' getrokken. Het kerkhof, de brouwerij en de villa liggen voortaan aan één straat.",
+      "certainty": "bevestigd",
+      "sources": [
+        {"title": "Archeologische en monumentenwandeling Opwijk-centrum", "publisher": "Heemkring Opwijk-Mazenzele", "url": "https://www.heemkringopwijk.net/HOM-alg/wan/1999.htm", "accessed": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "luchtfoto-1971",
+      "year": 1971,
+      "dateLabel": "zomer 1971",
+      "type": "kaart",
+      "layer": "okz71",
+      "title": "Kaartmoment: luchtfoto 1971",
+      "text": "De oudste luchtfoto van heel Vlaanderen in deze reeks. De Ringlaan is dan een paar jaar oud: kijk hoeveel er al langs gebouwd is.",
+      "certainty": "kaart",
+      "sources": [
+        {"title": "Orthofotomozaïek, kleinschalig, zomeropnamen (WMS)", "publisher": "Digitaal Vlaanderen", "url": "https://www.vlaanderen.be/datavindplaats/catalogus/orthofotomozaiek-kleinschalig-zomeropnamen", "accessed": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "aankoop-villa-1999",
+      "year": 1999,
+      "dateLabel": "1999",
+      "title": "De gemeente koopt de villa",
+      "text": "De gemeente koopt de brouwersvilla en richt ze in als administratief centrum (GAC II). Als kantoor was het huis eigenlijk niet gemaakt.",
+      "place": "gemeentehuis",
+      "certainty": "bevestigd",
+      "sources": [
+        {"title": "Infoblad april–mei 2016: Gemeente en OCMW onder 1 dak", "publisher": "Gemeente Opwijk", "url": "https://www.opwijk.be/sites/default/files/2025-02/2016-04-infoblad-april.pdf", "accessed": "2026-12-10"},
+        {"title": "Administratieve diensten kunnen terecht in vernieuwd GAC II", "publisher": "N-VA Opwijk (partijwebsite)", "url": "https://opwijk.n-va.be/nieuws/opwijkse-administratieve-diensten-van-gemeente-en-ocmw-kunnen-nu-terecht-in-vernieuwd-gac-ii", "accessed": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "frituur-2001",
+      "year": 2001,
+      "dateLabel": "april 2001",
+      "title": "Frituur De Ring: de vennootschap",
+      "text": "De vennootschap achter Frituur De Ring, Ringlaan 19, wordt opgericht. Let op: dat is de datum van het bedrijf, niet noodzakelijk van de frituur. Een 'legendarische' frituur is vermoedelijk ouder.",
+      "place": "frituur",
+      "certainty": "onzeker",
+      "sources": [
+        {"title": "FRITUUR DE RING (KBO 0474.485.101)", "publisher": "Busibee, op basis van KBO-gegevens", "url": "https://busibee.be/en/0474485101-de-ring", "accessed": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "gac-2016",
+      "year": 2016,
+      "date": "2016-01-29",
+      "dateLabel": "29 januari 2016",
+      "title": "Het vernieuwde gemeentehuis opent",
+      "text": "Na een uitgestelde en daarna maandenlange verbouwing wordt de villa officieel heropend als gemeentehuis voor gemeente en OCMW samen, door gouverneur Lodewijk De Witte en minister Maggie De Block. De vergaderzalen dragen namen uit de geschiedenis van de brouwerij.",
+      "place": "gemeentehuis",
+      "certainty": "bevestigd",
+      "sources": [
+        {"title": "Infoblad februari–maart 2016", "publisher": "Gemeente Opwijk", "url": "https://opwijk.be/sites/default/files/2025-03/2016-02-infoblad-februari_aangepast.pdf", "accessed": "2026-12-10"},
+        {"title": "Verbouwing GAC II niet voor 1 september", "publisher": "Goeiedag", "url": "https://goeiedag.be/opwijk/2014/02/verbouwing-gac-ii-niet-voor-1-september/", "accessed": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "archeologie-2017",
+      "year": 2017,
+      "dateLabel": "okt.–nov. 2017",
+      "title": "Proefsleuven aan Ringlaan en Steenweg op Merchtem",
+      "text": "Vlaams Erfgoed Centrum onderzoekt met proefsleuven de archeologische waarde van een terrein op de hoek van de Ringlaan en de Steenweg op Merchtem.",
+      "certainty": "bevestigd",
+      "sources": [
+        {"title": "VEC Nota 305: Ringlaan/Steenweg op Merchtem, Opwijk", "publisher": "Agentschap Onroerend Erfgoed (archeologieportaal)", "url": "https://loket.onroerenderfgoed.be/archeologie/notas/notas/5582/bijlagen/24713", "accessed": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "riolering-2018",
+      "year": 2018,
+      "date": "2018-10-15",
+      "dateLabel": "oktober 2018",
+      "title": "De Ringlaan gaat open voor de riolering",
+      "text": "Aquafin en Riopact leggen een gescheiden rioleringsstelsel in de Ringlaan, Hollestraat en Bruggeveld, zodat afvalwater niet langer in de grachten belandt. De weg wordt nadien heraangelegd, met een nieuw fietspad.",
+      "certainty": "bevestigd",
+      "sources": [
+        {"title": "Project Ringlaan, Hollestraat, Bruggeveld (2018–2019)", "publisher": "Gemeente Opwijk", "url": "https://opwijk.be/2018-2019-project-ringlaan-hollestraat-bruggeveld-aquafin", "accessed": "2026-12-10"},
+        {"title": "Bureauonderzoek weg- en rioleringswerken Ringlaan, Hollestraat en Bruggeveld", "publisher": "Agentschap Onroerend Erfgoed (archeologieportaal)", "url": "https://loket.onroerenderfgoed.be/archeologie/notas/notas/4168/bijlagen/18723", "accessed": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "heropening-2019",
+      "year": 2019,
+      "date": "2019-07-02",
+      "dateLabel": "2 juli 2019",
+      "title": "De vernieuwde Ringlaan wordt geopend",
+      "text": "De Ringlaan wordt officieel geopend na de werken, boven- en ondergronds.",
+      "certainty": "bevestigd",
+      "sources": [
+        {"title": "Infoblad augustus–september 2019", "publisher": "Gemeente Opwijk", "url": "https://www.opwijk.be/sites/default/files/2025-02/2019-08-infoblad-augustus.pdf", "accessed": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "brouwerij-2020",
+      "year": 2020,
+      "dateLabel": "2020",
+      "title": "Einde van het brouwen",
+      "text": "Na Brouwerij De Smedt brouwde Alken-Maes er nog Affligem. In 2020 stopt het brouwen op de site, na 85 jaar.",
+      "place": "brouwerij",
+      "certainty": "bevestigd",
+      "sources": [
+        {"title": "Oude Affligem-brouwerij in Opwijk wordt woon- en winkelproject Op-Ale", "publisher": "VRT NWS", "url": "https://www.vrt.be/vrtnws/nl/2026/09/21/vergunning-voor-op-ale-definitief-verkoop-op-oude-brouwerijsite/", "accessed": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "fietspaden-2023",
+      "year": 2023,
+      "dateLabel": "augustus 2023",
+      "title": "Het laatste stuk krijgt voet- en fietspaden",
+      "text": "Een klein deel van de Ringlaan had nog geen veilige voet- en fietspaden; daar starten in augustus 2023 de werken.",
+      "certainty": "bevestigd",
+      "sources": [
+        {"title": "Infoblad augustus 2023", "publisher": "Gemeente Opwijk", "url": "https://opwijk.be/infoblad-202308", "accessed": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "meubelen-theo-2025",
+      "year": 2025,
+      "date": "2025-08-13",
+      "dateLabel": "augustus 2025",
+      "title": "Geen 39 woningen op de site van Meubelen Theo",
+      "text": "De gemeente weigert de vergunning voor een project met 39 woningen en een handelsruimte op de vroegere site van Meubelen Theo, op de hoek van Steenweg op Merchtem, Sint-Paulusbaan en Ringlaan. Het bestuur vindt het te dicht voor het dorpse karakter.",
+      "place": "meubelen-theo",
+      "certainty": "bevestigd",
+      "sources": [
+        {"title": "Geen vergunning voor project met 39 woongelegenheden in Opwijk", "publisher": "VRT NWS", "url": "https://www.vrt.be/vrtnws/nl/2025/08/25/geen-vergunning-voor-project-met-39-woongelegenheden-in-opwijk/", "accessed": "2026-12-10"},
+        {"title": "Nieuw op de HOM-site (dossier Ringlaan 68)", "publisher": "Heemkring Opwijk-Mazenzele", "url": "https://heemkringopwijk.net/HOM-alg/nieuw/nieuw.htm", "accessed": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "op-ale-2026",
+      "year": 2026,
+      "dateLabel": "september 2026",
+      "title": "De brouwerij wordt Op-Ale",
+      "text": "De vergunning voor Op-Ale is definitief: 61 appartementen en 10 woningen op de oude brouwerijsite, met een publiek park van bijna 6.500 m². De hoofdgebouwen en gevels van de brouwerij blijven bewaard, en de oude brouwketels krijgen een plek in het publieke deel.",
+      "place": "brouwerij",
+      "certainty": "bevestigd",
+      "sources": [
+        {"title": "Oude Affligem-brouwerij in Opwijk wordt woon- en winkelproject Op-Ale", "publisher": "VRT NWS", "url": "https://www.vrt.be/vrtnws/nl/2026/09/21/vergunning-voor-op-ale-definitief-verkoop-op-oude-brouwerijsite/", "accessed": "2026-12-10"}
+      ]
+    }
+  ],
+  "openQuestions": [
+    "Sinds wanneer bestaat Frituur De Ring echt? De vennootschap is van 2001; de frituur zelf is wellicht ouder. Bronnen: oude telefoongidsen, het parochieblad (de heemkring heeft een inventaris 1950–1993), mensen uit de buurt.",
+    "Waar lag 'den Bocht' precies? De heemkring noemt het alleen als gebied waar de Ringlaan door loopt.",
+    "Welk huisnummer had de brouwerij? Ik gebruik voorlopig Ringlaan 67 als benadering (een gemeentelijke parkeerregeling spreekt van parkeerplaatsen 'tegenover huisnummer 67, langsheen de brouwerij').",
+    "Liep er vóór 1963 een oudere buurt- of voetweg op (een deel van) het tracé? Te controleren op de Atlas der Buurtwegen.",
+    "Oude foto's: de Beeldbank van Onroerend Erfgoed, Wikimedia Commons en het archief van de heemkring zijn de eerste plekken om te zoeken. Alleen beelden met een open licentie komen in de tijdslijn; voor de rest een link."
+  ],
+  "links": [
+    {"title": "Heemkring Opwijk-Mazenzele", "url": "https://www.heemkringopwijk.net/"},
+    {"title": "Wikimedia Commons: categorie Opwijk", "url": "https://commons.wikimedia.org/wiki/Category:Opwijk"},
+    {"title": "Beeldbank Onroerend Erfgoed", "url": "https://beeldbank.onroerenderfgoed.be/"},
+    {"title": "Inventaris Onroerend Erfgoed: zoeken in Opwijk", "url": "https://inventaris.onroerenderfgoed.be/erfgoedobjecten?gemeente=Opwijk"}
+  ]
+}

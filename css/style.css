@@ -1,0 +1,72 @@
+/*
+VOICE  rustig, archiefachtig, feitelijk; elke bewering met bron
+IDEA   een kadasterlegger: kaart boven, chronologische akte eronder
+PICTURE de kaart zelf, met historische lagen over elkaar
+COLOUR wit papier, inktzwart, baksteenrood als accent, kaartgroen voor kaartmomenten
+TYPE   Source Serif 4 voor titels, Inter voor tekst
+LAYOUT kaart bovenaan op volle breedte, tijdslijn als hangende jaartallen
+*/
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#121417);--ink:light-dark(#16181d,#e9e7e2);
+  --muted:light-dark(#5b6068,#a3a7ad);--line:light-dark(#e3e1dc,#2b2f35);
+  --alt:light-dark(#f4f2ee,#1a1d21);--brick:light-dark(#a8322a,#e0685c);
+  --map:light-dark(#2f6b4f,#6fbf95);--warn:light-dark(#8a5a00,#e0b354)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.08;text-wrap:balance;margin:0 0 .4em}
+h1{font-size:clamp(34px,6vw,52px)}h2{font-size:28px}
+a{color:var(--brick)}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px);max-width:1240px;margin:0 auto}
+.alt{background:var(--alt);max-width:none}
+.alt>*{max-width:1240px;margin-inline:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:10px max(5vw,16px);border-bottom:1px solid var(--line)}
+.brand{font-family:"Source Serif 4",Georgia,serif;font-weight:600;font-size:20px}
+.pick{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--muted)}
+select{font:16px Inter,sans-serif;min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+
+.intro{padding-bottom:16px}
+.muni{color:var(--brick);font-weight:600;margin:0 0 4px}
+.summary{max-width:68ch;font-size:17px;margin:0}
+
+.mapwrap{display:grid;grid-template-columns:minmax(0,1fr);max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+#map{height:clamp(320px,55vh,620px);border-radius:10px;border:1px solid var(--line);background:var(--alt)}
+.controls{padding:12px 0 0}
+.controls .row{display:flex;align-items:center;gap:10px}
+.controls button{min-width:44px;min-height:44px;font-size:24px;line-height:1;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);cursor:pointer}
+.controls button:focus-visible,select:focus-visible,input:focus-visible,.event:focus-visible{outline:3px solid var(--brick);outline-offset:2px}
+.layerinfo{flex:1;text-align:center}
+.layerinfo strong{display:block;font-size:17px}
+.layerinfo span{color:var(--muted);font-size:14px}
+input[type=range]{width:100%;min-height:44px;accent-color:var(--brick)}
+.opacity{display:block;font-size:13px;color:var(--muted)}
+.attr{font-size:13px;color:var(--muted);margin:4px 0 0}
+
+.legend{font-size:14px;color:var(--muted)}
+.badge{display:inline-block;font-size:13px;padding:1px 8px;border-radius:99px;border:1px solid currentColor;margin-right:4px;white-space:nowrap}
+.badge.bevestigd{color:var(--ink)}.badge.onzeker{color:var(--warn)}.badge.kaart{color:var(--map)}
+
+.timeline{list-style:none;margin:0;padding:0}
+.event{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:16px;padding:18px 8px;border-top:1px solid var(--line);cursor:pointer;border-radius:6px}
+.event:hover{background:var(--alt)}
+.event.active{background:var(--alt);box-shadow:inset 4px 0 0 var(--brick)}
+.event .when{font-family:"Source Serif 4",Georgia,serif;font-weight:600;font-size:24px;line-height:1.1}
+.event .when small{display:block;font:13px Inter,sans-serif;color:var(--muted);margin-top:4px}
+.event h3{font-size:18px;margin:0 0 4px;line-height:1.25}
+.event p{margin:0 0 8px;max-width:68ch}
+.event .meta{font-size:13px;color:var(--muted)}
+.event .src{font-size:13px;margin:6px 0 0;padding-left:1.1em}
+.event .src li{margin:2px 0}
+.event.kaart .when{color:var(--map)}
+@media(max-width:600px){.event{grid-template-columns:minmax(0,1fr);gap:4px}}
+
+.questions,.links{padding-left:1.2em;max-width:72ch}
+.questions li,.links li{margin:0 0 10px}
+.note{font-size:14px;color:var(--muted);max-width:72ch}
+.foot{font-size:13px;color:var(--muted);border-top:1px solid var(--line)}
+
+.pin{width:16px;height:16px;border-radius:50%;background:var(--brick);border:3px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.4)}
+.pin.on{width:22px;height:22px;background:#111}
+.leaflet-container{font:14px Inter,sans-serif}
