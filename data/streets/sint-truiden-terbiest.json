@@ -39,8 +39,11 @@
       "label": "Kapel 'van de zeven lindekes' (volksnaam)",
       "street": "Terbiest",
       "number": "157",
-      "approximate": true,
-      "note": "Ligging volgens lokale kennis: bij Terbiest 157/165, helemaal op het einde van de weg."
+      "note": "Ligging via Plus Code R6MC+48 (Google Maps), adres Terbiest 157/165; lokale kennis.",
+      "latlon": [
+        50.832812,
+        5.220813
+      ]
     }
   },
   "events": [
