@@ -4,5 +4,11 @@
     "name": "Ringlaan",
     "municipality": "Opwijk",
     "file": "data/streets/opwijk-ringlaan.json"
+  },
+  {
+    "id": "sint-truiden-terbiest",
+    "name": "Terbiest",
+    "municipality": "Sint-Truiden",
+    "file": "data/streets/sint-truiden-terbiest.json"
   }
 ]

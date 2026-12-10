@@ -29,6 +29,7 @@ select{font:16px Inter,sans-serif;min-height:44px;padding:0 10px;border:1px soli
 
 .intro{padding-bottom:16px}
 .muni{color:var(--brick);font-weight:600;margin:0 0 4px}
+.alias{display:block;font:400 17px/1.4 Inter,sans-serif;color:var(--muted);margin-top:6px}
 .summary{max-width:68ch;font-size:17px;margin:0}
 
 .mapwrap{display:grid;grid-template-columns:minmax(0,1fr);max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}

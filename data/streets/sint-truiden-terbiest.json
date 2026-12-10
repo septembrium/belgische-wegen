@@ -1,0 +1,297 @@
+{
+  "id": "sint-truiden-terbiest",
+  "name": "Terbiest",
+  "aliases": ["Terbiestweg"],
+  "municipality": "Sint-Truiden",
+  "postcode": "3800",
+  "osmName": "Terbiest",
+  "fallbackCenter": [50.825, 5.19],
+  "summary": "Een weg ten noorden van Sint-Truiden, genoemd naar een heerlijkheid die al in de 13de eeuw opduikt. Langs de weg liggen een waterkasteel uit 1627, dat achtereenvolgens fabriek, landbouwschool en hotelschool werd, en de vroegere commanderij van Bernissem. Er loopt ook een stuk expresweg dat nergens naartoe leidt.",
+  "updated": "2026-12-10",
+  "places": {
+    "kasteel": {"label": "Kasteel van Terbiest", "street": "Terbiest", "number": "104", "approximate": true},
+    "hotelschool": {"label": "Vroegere Hotelschool Hasselt, campus Terbiest", "street": "Terbiest", "number": "108"},
+    "bernissem": {"label": "Vroegere commanderij van Bernissem (hoeve)", "street": "Bernissem", "number": "16"}
+  },
+  "events": [
+    {
+      "id": "heerlijkheid-13e",
+      "year": 1250,
+      "dateLabel": "13de eeuw",
+      "title": "De heerlijkheid Terbiest",
+      "text": "Terbiest is een oude heerlijkheid die al in de 13de eeuw vermeld wordt. Rond 1490 komt ze, via een huwelijk, in handen van de familie de Blocquerie.",
+      "place": "kasteel",
+      "certainty": "bevestigd",
+      "sources": [
+        {"title": "Kasteel van Terbiest", "publisher": "Wikipedia (nl)", "url": "https://nl.wikipedia.org/wiki/Kasteel_van_Terbiest", "accessed": "2026-12-10"},
+        {"title": "Terbiest", "publisher": "Guus Pauwels (kastelensite)", "url": "https://www.guuspauwels.nl/b%20site/page329.html", "accessed": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "kasteel-1627",
+      "year": 1627,
+      "dateLabel": "1627",
+      "title": "Christoffel de Blocquerie bouwt een waterkasteel",
+      "text": "Christoffel de Blocquerie, kanselier van de prins-bisschop van Luik, laat een waterkasteel bouwen. Van die bouw blijft het oostelijke deel over: een L-vormige vleugel met het poortgebouw. Het jaartal staat op een cartouche onder een venster van de poorttoren, en het wapenschild van de bouwheer prijkt boven de poort.",
+      "place": "kasteel",
+      "certainty": "bevestigd",
+      "sources": [
+        {"title": "Kasteel van Terbiest (fiche 23063)", "publisher": "Agentschap Onroerend Erfgoed", "url": "https://inventaris.onroerenderfgoed.be/teksten/23063", "accessed": "2026-12-10"},
+        {"title": "Terbiest", "publisher": "Guus Pauwels (kastelensite)", "url": "https://www.guuspauwels.nl/b%20site/page329.html", "accessed": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "bernissem-1660",
+      "year": 1660,
+      "dateLabel": "1660",
+      "title": "Een nieuw commandeurshuis in Bernissem",
+      "text": "Bernissem was een commanderij van de Duitse Orde en hing af van de landcommanderij Alden Biesen. In 1660 verrijst er een nieuw commandeurshuis; het jaartal en een monogram staan in het fronton.",
+      "place": "bernissem",
+      "certainty": "bevestigd",
+      "sources": [
+        {"title": "Herenboerenparkje van de Commanderij van Bernissem", "publisher": "Agentschap Onroerend Erfgoed", "url": "https://inventaris.onroerenderfgoed.be/erfgoedobjecten/303374", "accessed": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "kaartboek-1697",
+      "year": 1697,
+      "dateLabel": "1697",
+      "title": "Bernissem op het kaartboek van de abdij",
+      "text": "Op het kaartboek van de abdij van Sint-Truiden staat Bernissem getekend als een groep losse gebouwen bij een bron, de 'Horionfonteijn'.",
+      "place": "bernissem",
+      "certainty": "bevestigd",
+      "sources": [
+        {"title": "Herenboerenparkje van de Commanderij van Bernissem", "publisher": "Agentschap Onroerend Erfgoed", "url": "https://inventaris.onroerenderfgoed.be/erfgoedobjecten/303374", "accessed": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "ferraris",
+      "year": 1774,
+      "dateLabel": "1771–1778",
+      "type": "kaart",
+      "layer": "ferraris",
+      "title": "Kaartmoment: Ferraris",
+      "text": "Op de Ferrariskaart ligt Bernissem als een omgracht goed tussen de boomgaarden. Zoek ook het waterkasteel van Terbiest: bestaat de weg ertussen al?",
+      "certainty": "kaart",
+      "sources": [
+        {"title": "Raadpleegdienst historische cartografie (WMS)", "publisher": "Digitaal Vlaanderen", "url": "https://www.vlaanderen.be/datavindplaats/catalogus/raadpleegdienst-voor-historische-cartografie", "accessed": "2026-12-10"},
+        {"title": "Herenboerenparkje van de Commanderij van Bernissem", "publisher": "Agentschap Onroerend Erfgoed", "url": "https://inventaris.onroerenderfgoed.be/erfgoedobjecten/303374", "accessed": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "suikerfabriek-1839",
+      "year": 1839,
+      "dateLabel": "ca. 1839",
+      "title": "Bernissem wordt een suikerfabriek",
+      "text": "Na het Ancien Régime krijgt de commanderij een andere bestemming. Hyacinthe de Chestret begint rond 1839 een bietsuikerfabriek in het commandeurshuis.",
+      "place": "bernissem",
+      "certainty": "bevestigd",
+      "sources": [
+        {"title": "Herenboerenparkje van de Commanderij van Bernissem", "publisher": "Agentschap Onroerend Erfgoed", "url": "https://inventaris.onroerenderfgoed.be/erfgoedobjecten/303374", "accessed": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "atlas-buurtwegen",
+      "year": 1843,
+      "dateLabel": "ca. 1841",
+      "type": "kaart",
+      "layer": "abw",
+      "title": "Kaartmoment: Atlas der Buurtwegen",
+      "text": "Staat de latere Terbiestweg hier al op als buurtweg, en met welk nummer? Vergelijk het tracé met de weg van vandaag.",
+      "certainty": "kaart",
+      "sources": [
+        {"title": "Atlas der Buurtwegen", "publisher": "Digitaal Vlaanderen / provincies", "url": "https://www.vlaanderen.be/datavindplaats/catalogus/atlas-der-buurtwegen", "accessed": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "spoor-1884",
+      "year": 1884,
+      "dateLabel": "1884",
+      "title": "Een eigen spoorlijn naar de suikerfabriek",
+      "text": "Een privéspoorlijn verbindt de fabriek van Bernissem met de lijn Tienen–Tongeren. De kaart van 1897 toont een fabriek met uitgebreide gebouwen.",
+      "place": "bernissem",
+      "certainty": "bevestigd",
+      "sources": [
+        {"title": "Herenboerenparkje van de Commanderij van Bernissem", "publisher": "Agentschap Onroerend Erfgoed", "url": "https://inventaris.onroerenderfgoed.be/erfgoedobjecten/303374", "accessed": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "vanslype-1905",
+      "year": 1905,
+      "dateLabel": "1905",
+      "title": "Het kasteel wordt een bedrijf",
+      "text": "De familie Vanslype koopt Terbiest en bouwt er een industrieel complex bij, met onder meer een mouterij en een distilleerderij. De familienaam van de echtgenote verschilt per bron (Myers of Wyers).",
+      "place": "kasteel",
+      "certainty": "bevestigd",
+      "sources": [
+        {"title": "Kasteel van Terbiest (fiche 23063)", "publisher": "Agentschap Onroerend Erfgoed", "url": "https://inventaris.onroerenderfgoed.be/teksten/23063", "accessed": "2026-12-10"},
+        {"title": "Kasteel van Terbiest", "publisher": "Wikipedia (nl)", "url": "https://nl.wikipedia.org/wiki/Kasteel_van_Terbiest", "accessed": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "suikerfabriek-1913",
+      "year": 1913,
+      "dateLabel": "1913",
+      "title": "De suikerfabriek verdwijnt",
+      "text": "De fabriek van Bernissem wordt afgebroken; de hoeve blijft. Op de stafkaart van 1949 staat Bernissem opnieuw als boerderij.",
+      "place": "bernissem",
+      "certainty": "bevestigd",
+      "sources": [
+        {"title": "Herenboerenparkje van de Commanderij van Bernissem", "publisher": "Agentschap Onroerend Erfgoed", "url": "https://inventaris.onroerenderfgoed.be/erfgoedobjecten/303374", "accessed": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "landbouwschool-1949",
+      "year": 1949,
+      "dateLabel": "1949",
+      "title": "De staat koopt Terbiest voor een school",
+      "text": "De Belgische staat koopt het domein om er de Rijksland- en tuinbouwschool in onder te brengen.",
+      "place": "kasteel",
+      "certainty": "bevestigd",
+      "sources": [
+        {"title": "Kasteel van Terbiest (fiche 23063)", "publisher": "Agentschap Onroerend Erfgoed", "url": "https://inventaris.onroerenderfgoed.be/teksten/23063", "accessed": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "a24-1971",
+      "year": 1971,
+      "dateLabel": "1971–1972",
+      "title": "De A24 staat op de tekentafel",
+      "text": "Op 4 november 1971 belast minister Jos De Saeger een intercommunale met de aanleg van de A24. In het snelwegenprogramma van 1972 loopt die van Eindhoven via Hasselt en Sint-Truiden naar Hoei. Na protest van boeren in Haspengouw blijft alleen het stuk tot Brustem een autosnelweg; voorbij Brustem wordt het een expresweg.",
+      "certainty": "bevestigd",
+      "sources": [
+        {"title": "A24 Eindhoven – Hasselt – Hoei: geschiedenis en planning", "publisher": "Wegen-Routes.be", "url": "https://wegen-routes.be/doss/A24n.html", "accessed": "2026-12-10"},
+        {"title": "N74 (België)", "publisher": "Wikipedia (nl)", "url": "https://nl.wikipedia.org/wiki/N74_(Belgi%C3%AB)", "accessed": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "n718-bouw",
+      "year": 1975,
+      "dateLabel": "jaren 1970–1980",
+      "title": "De N718: een snelweg die halverwege stopt",
+      "text": "De N718 was gepland als deel van een grote ring rond Sint-Truiden, een oost-westas van Tienen tot voorbij Tongeren die ook de A24 moest voeden. Er kwam maar iets meer dan 3 km, tussen de Hasseltsesteenweg bij Melveren en de N759 bij Ordingen, uitgevoerd als 2x2 rijstroken met middenberm en pechstroken. Besparingen bij Openbare Werken legden de bouw begin jaren 1980 stil. In de volksmond heet het 'de kortste autosnelweg van België', al is het officieel geen autosnelweg.",
+      "certainty": "bevestigd",
+      "sources": [
+        {"title": "N718 (België)", "publisher": "Wikipedia (nl)", "url": "https://nl.wikipedia.org/wiki/N718_(Belgi%C3%AB)", "accessed": "2026-12-10"},
+        {"title": "De N718, van N80 naar Melveren decor voor laatste aflevering Familie", "publisher": "Haspengouws Nieuws", "url": "https://www.haspengouwsnieuws.be/nl/node/2179", "accessed": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "luchtfoto-1979",
+      "year": 1985,
+      "dateLabel": "1979–1990",
+      "type": "kaart",
+      "layer": "okz79",
+      "title": "Kaartmoment: luchtfoto 1979–1990",
+      "text": "Hier zie je de N718 af. Waar loopt hij over of onder de Terbiest, en waar houdt hij op in het veld?",
+      "certainty": "kaart",
+      "sources": [
+        {"title": "Orthofotomozaïek, kleinschalig, zomeropnamen (WMS)", "publisher": "Digitaal Vlaanderen", "url": "https://www.vlaanderen.be/datavindplaats/catalogus/orthofotomozaiek-kleinschalig-zomeropnamen", "accessed": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "bescherming-1981",
+      "year": 1981,
+      "date": "1981-11-30",
+      "dateLabel": "30 november 1981",
+      "title": "Kasteel en landgoed worden beschermd",
+      "text": "De oude delen van het kasteel, de Sint-Joriskapel en het landgoed worden beschermd. Het adres in het besluit is dan nog 'Terbiestweg 26'.",
+      "place": "kasteel",
+      "certainty": "bevestigd",
+      "sources": [
+        {"title": "Besluit: Kasteel Terbiest, oude gedeelten, Sint-Joriskapel en landgoed", "publisher": "Agentschap Onroerend Erfgoed", "url": "https://besluiten.onroerenderfgoed.be/besluiten/1764", "accessed": "2026-12-10"},
+        {"title": "Beschermingsbesluit (pdf)", "publisher": "Agentschap Onroerend Erfgoed", "url": "https://besluiten.onroerenderfgoed.be/besluiten/1764/bestanden/5983", "accessed": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "bernissem-1982",
+      "year": 1982,
+      "date": "1982-06-29",
+      "dateLabel": "29 juni 1982",
+      "title": "Bernissem wordt beschermd",
+      "text": "De kapel, het neerhof en het poortgebouw van Bernissem worden beschermd als monument, en de omgeving als dorpsgezicht.",
+      "place": "bernissem",
+      "certainty": "bevestigd",
+      "sources": [
+        {"title": "Herenboerenparkje van de Commanderij van Bernissem", "publisher": "Agentschap Onroerend Erfgoed", "url": "https://inventaris.onroerenderfgoed.be/erfgoedobjecten/303374", "accessed": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "hotelschool-1992",
+      "year": 1992,
+      "dateLabel": "1992 of 1995",
+      "title": "De hotelschool trekt in",
+      "text": "Het kasteeldomein gaat deel uitmaken van de Hotelschool Hasselt, die een deel van de zalen als restaurant gebruikt. Over het startjaar zijn de bronnen het niet eens: Truiens Nieuws zegt 1992, Het Graafschap Loon 1995.",
+      "place": "hotelschool",
+      "certainty": "onzeker",
+      "sources": [
+        {"title": "Domein Terbiest te koop gezet", "publisher": "Truiens Nieuws", "url": "https://www.truiensnieuws.be/sint_truiden/domein-terbiest-te-koop-gezet/", "accessed": "2026-12-10"},
+        {"title": "Sint-Truiden: kastelen in Haspengouw", "publisher": "Het Graafschap Loon", "url": "https://www.graafschaploon.be/bezienswaardigheden-in-loon/1-kastelen-in-haspengouw/sint-truiden", "accessed": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "hotelschool-2014",
+      "year": 2014,
+      "dateLabel": "juli 2014",
+      "title": "De hotelschool vertrekt",
+      "text": "Plannen voor een groot hotel en haalbaarheidsstudies leveren niets op. In juli 2014 sluit de hotelschool definitief de deuren in Terbiest, en daarna raakt het domein in verval.",
+      "place": "hotelschool",
+      "certainty": "bevestigd",
+      "sources": [
+        {"title": "Domein Terbiest te koop gezet", "publisher": "Truiens Nieuws", "url": "https://www.truiensnieuws.be/sint_truiden/domein-terbiest-te-koop-gezet/", "accessed": "2026-12-10"},
+        {"title": "Kasteel Terbiest… Dje grinst oech oer oege aat", "publisher": "Truineer", "url": "https://www.truineer.be/2020/06/kasteel-terbiest-dje-grinst-oech-oer-oege-aat/", "accessed": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "te-koop-2023",
+      "year": 2023,
+      "dateLabel": "januari 2023",
+      "title": "GO! zet het domein te koop",
+      "text": "Het gemeenschapsonderwijs verkoopt het kasteeldomein van zo'n 16 hectare. Er komen zes kandidaat-kopers; de stad Sint-Truiden is er één van.",
+      "place": "kasteel",
+      "certainty": "bevestigd",
+      "sources": [
+        {"title": "Stad Sint-Truiden doet bod op kasteeldomein Terbiest", "publisher": "VRT NWS", "url": "https://www.vrt.be/vrtnws/nl/2023/01/10/stad-sint-truiden-doet-bod-op-kasteeldomein-terbiest/", "accessed": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "verkocht-2024",
+      "year": 2024,
+      "dateLabel": "november 2024",
+      "title": "Verkocht aan een lokale projectontwikkelaar",
+      "text": "Het kasteel wordt verkocht aan een projectontwikkelaar uit de streek. Wat er komt, is nog niet duidelijk; de koper ziet er een ontmoetingsplek in.",
+      "place": "kasteel",
+      "certainty": "bevestigd",
+      "sources": [
+        {"title": "Kasteel van Terbiest in Sint-Truiden verkocht aan lokale projectontwikkelaar", "publisher": "VRT NWS", "url": "https://www.vrt.be/vrtnws/nl/2024/11/27/kasteel-van-terbiest-in-sint-truiden-verkocht/", "accessed": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "n722-2024",
+      "year": 2024,
+      "date": "2024-07-08",
+      "dateLabel": "2024–2027",
+      "title": "De Hasseltsesteenweg krijgt fietspaden, vanaf de rotonde Terbiest",
+      "text": "Wegen en Verkeer legt fietspaden en gescheiden riolering aan langs de N722. De eerste fase start aan de rotonde Melveren-Centrum/Terbiest; de tweede zone loopt tot voorbij de brug van de N718 en zou in het voorjaar van 2027 klaar moeten zijn.",
+      "certainty": "bevestigd",
+      "sources": [
+        {"title": "N722 Sint-Truiden: opstart grondverwerving", "publisher": "Agentschap Wegen en Verkeer", "url": "https://www.wegenenverkeer.be/sites/default/files/uploads/documenten/210916_N722%20Sint-Truiden%20-%20opstart%20grondverwerving_0.pdf", "accessed": "2026-12-10"},
+        {"title": "Fietspaden voor Hasseltsesteenweg in Sint-Truiden – zone 2", "publisher": "Agentschap Wegen en Verkeer", "url": "https://wegenenverkeer.be/werken/fietspaden-voor-hasseltsesteenweg-sint-truiden-zone-2", "accessed": "2026-12-10"}
+      ]
+    }
+  ],
+  "openQuestions": [
+    "Wanneer werd 'Terbiestweg' omgedoopt tot 'Terbiest', en kreeg de weg toen ook nieuwe huisnummers? In 1981 lag het kasteel nog op Terbiestweg 26; vandaag zit het rond nummer 104–108.",
+    "Hoe kruist de N718 de Terbiest: met een brug, een tunnel of helemaal niet? Te controleren op de luchtfoto's en het huidige tracé.",
+    "Het industrieterrein aan de kant van Sint-Truiden: welk terrein is dat precies, en sinds wanneer? Er is een nieuw kmo-park 'Ter Biest' bij de Hasseltsesteenweg/N80, maar of dat het bedoelde terrein is, moet nog blijken.",
+    "Het woonzorgcentrum aan het einde van de weg: hoe heet het en wanneer werd het gebouwd? Daarvoor vond ik nog geen bron.",
+    "Wat is er overgebleven van de mouterij en distilleerderij van Vanslype? En waar liep de privéspoorlijn van Bernissem?",
+    "Startjaar van de hotelschool: 1992 of 1995?"
+  ],
+  "links": [
+    {"title": "Inventaris Onroerend Erfgoed: Kasteel van Terbiest", "url": "https://inventaris.onroerenderfgoed.be/teksten/23063"},
+    {"title": "Inventaris Onroerend Erfgoed: Commanderij van Bernissem (park)", "url": "https://inventaris.onroerenderfgoed.be/erfgoedobjecten/303374"},
+    {"title": "Wikimedia Commons: categorie Sint-Truiden", "url": "https://commons.wikimedia.org/wiki/Category:Sint-Truiden"},
+    {"title": "Beeldbank Onroerend Erfgoed", "url": "https://beeldbank.onroerenderfgoed.be/"}
+  ]
+}

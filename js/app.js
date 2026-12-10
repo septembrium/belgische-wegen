@@ -159,6 +159,7 @@
     document.title = s.name + ', ' + s.municipality + ' — Belgische wegen';
     $('muni').textContent = s.municipality + (s.postcode ? ' (' + s.postcode + ')' : '');
     $('title').textContent = s.name;
+    if (s.aliases && s.aliases.length) $('title').append(el('span', 'alias', 'ook gekend als ' + s.aliases.join(', ')));
     $('summary').textContent = s.summary;
     $('updated').textContent = 'Laatst bijgewerkt: ' + s.updated;
     const q = $('questions'); q.textContent = '';
