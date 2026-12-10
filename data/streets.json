@@ -10,5 +10,11 @@
     "name": "Terbiest",
     "municipality": "Sint-Truiden",
     "file": "data/streets/sint-truiden-terbiest.json"
+  },
+  {
+    "id": "opwijk-nijverseel",
+    "name": "Nijverseel (Kerseveldmeers)",
+    "municipality": "Opwijk",
+    "file": "data/streets/opwijk-nijverseel.json"
   }
 ]

@@ -109,7 +109,7 @@
   function renderTimeline(s) {
     const ol = $('timeline');
     ol.textContent = '';
-    const events = [...s.events].sort((a, b) => (a.date || String(a.year)).localeCompare(b.date || String(b.year)));
+    const events = [...s.events].sort((a, b) => (a.year - b.year) || (a.date || '').localeCompare(b.date || ''));
     for (const ev of events) {
       const li = el('li', 'event' + (ev.type === 'kaart' ? ' kaart' : ''));
       li.tabIndex = 0;
@@ -159,7 +159,8 @@
     document.title = s.name + ', ' + s.municipality + ' — Belgische wegen';
     $('muni').textContent = s.municipality + (s.postcode ? ' (' + s.postcode + ')' : '');
     $('title').textContent = s.name;
-    if (s.aliases && s.aliases.length) $('title').append(el('span', 'alias', 'ook gekend als ' + s.aliases.join(', ')));
+    if (s.subtitle) $('title').append(el('span', 'alias', s.subtitle));
+    else if (s.aliases && s.aliases.length) $('title').append(el('span', 'alias', 'ook gekend als ' + s.aliases.join(', ')));
     $('summary').textContent = s.summary;
     $('updated').textContent = 'Laatst bijgewerkt: ' + s.updated;
     const q = $('questions'); q.textContent = '';

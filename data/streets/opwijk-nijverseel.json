@@ -1,0 +1,480 @@
+{
+  "id": "opwijk-nijverseel",
+  "name": "Nijverseel",
+  "aliases": [
+    "Kerseveldmeersch"
+  ],
+  "municipality": "Opwijk",
+  "postcode": "1745",
+  "osmName": "Kerseveldmeers",
+  "fallbackCenter": [
+    50.96526,
+    4.15535
+  ],
+  "summary": "Geen straat maar een gehucht van Opwijk, op het kruispunt van de steenweg Brussel–Dendermonde en de steenweg op Aalst. Eeuwenlang hoorde het bij de parochie Opwijk, en voor de mis liepen velen naar Baardegem. Pas in 1939 kreeg het een eigen kerk, en daarna groeide er een kerkwijk omheen met parochiezaal Familieheem aan de Kerseveldmeers.",
+  "updated": "2026-12-10",
+  "places": {
+    "kerk": {
+      "label": "Onze-Lieve-Vrouw Middelareskerk",
+      "street": "Nijverseelstraat",
+      "number": "48",
+      "latlon": [
+        50.96526,
+        4.15535
+      ]
+    },
+    "familieheem": {
+      "label": "Parochiezaal Familieheem",
+      "street": "Kerseveldmeers",
+      "number": "2"
+    },
+    "jongensschool": {
+      "label": "Voormalige gemeentelijke jongensschool",
+      "street": "Steenweg op Aalst",
+      "number": "59"
+    }
+  },
+  "events": [
+    {
+      "id": "niversala",
+      "year": 600,
+      "dateLabel": "Merovingische tijd",
+      "title": "Een hoeve genaamd Niversala",
+      "text": "Volgens de heemkring gaat het gehucht terug op een Merovingische hoeve, Niversala, op het Nijverseelveld. Het tweede deel van de naam komt van het West-Germaanse sali (woning, zaal); het eerste deel is onverklaard.",
+      "certainty": "onzeker",
+      "sources": [
+        {
+          "title": "Heemwandeling in Nijverseel (1997)",
+          "publisher": "Heemkring Opwijk-Mazenzele",
+          "url": "https://heemkringopwijk.net/HOM-alg/wan/1997.htm",
+          "accessed": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "leenmannen-1365",
+      "year": 1365,
+      "dateLabel": "1365",
+      "title": "Ram en Willem van Niversele",
+      "text": "De oudste vermelding met jaartal: Ram en Willem van Niversele zijn leenmannen van de graaf. Daarna duikt de naam op in allerlei spellingen: niversele (1440), niverzele (1470), nivercele (1513).",
+      "certainty": "bevestigd",
+      "sources": [
+        {
+          "title": "Heemwandeling in Nijverseel (1997)",
+          "publisher": "Heemkring Opwijk-Mazenzele",
+          "url": "https://heemkringopwijk.net/HOM-alg/wan/1997.htm",
+          "accessed": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "mersch-1530",
+      "year": 1530,
+      "dateLabel": "1530",
+      "title": "Een gemeenschappelijke meers",
+      "text": "De Kersveldmeers is dan nog een 'ghemeijnen mersch', een gemeenschappelijke weide. De heemkring noemt 'Kersveldmeers' eigenlijk een foute naam: het echte toponiem is Kersveld.",
+      "certainty": "bevestigd",
+      "sources": [
+        {
+          "title": "Heemwandeling in Nijverseel (1997)",
+          "publisher": "Heemkring Opwijk-Mazenzele",
+          "url": "https://heemkringopwijk.net/HOM-alg/wan/1997.htm",
+          "accessed": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "gehucht-1725",
+      "year": 1725,
+      "dateLabel": "1725–1726",
+      "title": "Een gehucht met 41 huizen",
+      "text": "Het kaart- en metingboek spreekt van 'het gehucht van Nijverseel', met 41 woonhuizen of hofsteden.",
+      "certainty": "bevestigd",
+      "sources": [
+        {
+          "title": "Heemwandeling in Nijverseel (1997)",
+          "publisher": "Heemkring Opwijk-Mazenzele",
+          "url": "https://heemkringopwijk.net/HOM-alg/wan/1997.htm",
+          "accessed": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "ferraris",
+      "year": 1775,
+      "dateLabel": "1771–1778",
+      "title": "Kaartmoment: Ferraris",
+      "text": "Rond 1775 telt de heemkring op de Ferrariskaart 75 huizen in Nijverseel. Tel mee en zoek de oude hoven.",
+      "certainty": "kaart",
+      "sources": [
+        {
+          "title": "Heemwandeling in Nijverseel (1997)",
+          "publisher": "Heemkring Opwijk-Mazenzele",
+          "url": "https://heemkringopwijk.net/HOM-alg/wan/1997.htm",
+          "accessed": "2026-12-10"
+        },
+        {
+          "title": "Raadpleegdienst historische cartografie (WMS)",
+          "publisher": "Digitaal Vlaanderen",
+          "url": "https://www.vlaanderen.be/datavindplaats/catalogus/raadpleegdienst-voor-historische-cartografie",
+          "accessed": "2026-12-10"
+        }
+      ],
+      "type": "kaart",
+      "layer": "ferraris"
+    },
+    {
+      "id": "steenweg-dendermonde",
+      "year": 1787,
+      "dateLabel": "1782–1815",
+      "title": "De steenweg Brussel–Dendermonde",
+      "text": "Keizer Jozef II geeft in 1782 toelating, het octrooi volgt op 17 december 1787. Door de Brabantse Omwenteling raakt het Brabantse deel pas na 1815 af. Vandaag is dit de N47.",
+      "certainty": "bevestigd",
+      "sources": [
+        {
+          "title": "Heemwandeling in Nijverseel (1997)",
+          "publisher": "Heemkring Opwijk-Mazenzele",
+          "url": "https://heemkringopwijk.net/HOM-alg/wan/1997.htm",
+          "accessed": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "steenweg-aalst",
+      "year": 1845,
+      "dateLabel": "1845–1847",
+      "title": "De steenweg op Aalst wordt aangelegd",
+      "text": "3.556 meter steenweg, voor 30.700 frank. Nijverseel ligt voortaan op een kruispunt van twee steenwegen.",
+      "certainty": "bevestigd",
+      "sources": [
+        {
+          "title": "Heemwandeling in Nijverseel (1997)",
+          "publisher": "Heemkring Opwijk-Mazenzele",
+          "url": "https://heemkringopwijk.net/HOM-alg/wan/1997.htm",
+          "accessed": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "leireken-1879",
+      "year": 1879,
+      "dateLabel": "12 oktober 1879",
+      "title": "Het Leireken rijdt door Nijverseel",
+      "text": "De spoorlijn Londerzeel–Aalst gaat open. In 1906 komt er een halte Nijverseel. De laatste reizigerstrein Opwijk–Aalst rijdt op 1 juni 1957, de laatste goederentrein in 1976. Sinds 1978 is het een fietspad.",
+      "certainty": "bevestigd",
+      "sources": [
+        {
+          "title": "Heemwandeling in Nijverseel (1997)",
+          "publisher": "Heemkring Opwijk-Mazenzele",
+          "url": "https://heemkringopwijk.net/HOM-alg/wan/1997.htm",
+          "accessed": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "vrije-school-1897",
+      "year": 1897,
+      "dateLabel": "oktober 1897",
+      "title": "Een parochiale school, met eigen bakstenen",
+      "text": "Op 1 oktober 1897 start een vrije parochiale school; voor de bouw werd begin dat jaar een steenoven opgezet langs de Luikerweg.",
+      "certainty": "bevestigd",
+      "sources": [
+        {
+          "title": "Heemwandeling in Nijverseel (1997)",
+          "publisher": "Heemkring Opwijk-Mazenzele",
+          "url": "https://heemkringopwijk.net/HOM-alg/wan/1997.htm",
+          "accessed": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "bevolking-1930",
+      "year": 1930,
+      "dateLabel": "1725–1930",
+      "title": "Van 41 huizen naar 1.583 inwoners",
+      "text": "1796: 557 mensen in 110 gezinnen. 1840: 867 inwoners. 1899: 1.520 mensen in 206 huizen. 1930: 1.583 inwoners (met de Kalkestraat). De kerk van Opwijk lag ver; velen gingen naar de mis in Baardegem.",
+      "certainty": "bevestigd",
+      "sources": [
+        {
+          "title": "Heemwandeling in Nijverseel (1997)",
+          "publisher": "Heemkring Opwijk-Mazenzele",
+          "url": "https://heemkringopwijk.net/HOM-alg/wan/1997.htm",
+          "accessed": "2026-12-10"
+        },
+        {
+          "title": "Onze-Lieve-Vrouw Middelareskerk (Nijverseel)",
+          "publisher": "Wikipedia (nl)",
+          "url": "https://nl.wikipedia.org/wiki/Onze-Lieve-Vrouw_Middelareskerk_(Nijverseel)",
+          "accessed": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "kapelanie-1937",
+      "year": 1937,
+      "dateLabel": "28 juli 1937",
+      "title": "Nijverseel krijgt een kapelanie",
+      "text": "Na jaren klagen over de afstand tot de kerk wordt bij koninklijk besluit een kapelanie opgericht, afhankelijk van Sint-Paulus Opwijk. Een perceel langs de Nijverseelstraat wordt geschonken voor een hulpkapel. Leon Van Pevenage wordt kapelaan.",
+      "certainty": "bevestigd",
+      "sources": [
+        {
+          "title": "Onze-Lieve-Vrouw Middelares Nijverseel: van kapelanie tot parochie",
+          "publisher": "Heemkring Opwijk-Mazenzele",
+          "url": "https://heemkringopwijk.net/HOM-alg/hb/nijverseel.htm",
+          "accessed": "2026-12-10"
+        },
+        {
+          "title": "Heemwandeling in Nijverseel (1997)",
+          "publisher": "Heemkring Opwijk-Mazenzele",
+          "url": "https://heemkringopwijk.net/HOM-alg/wan/1997.htm",
+          "accessed": "2026-12-10"
+        }
+      ],
+      "place": "kerk"
+    },
+    {
+      "id": "jongensschool-1938",
+      "year": 1938,
+      "dateLabel": "3 januari 1938",
+      "title": "De gemeentelijke jongensschool opent",
+      "text": "De school aan de steenweg op Aalst, gebouwd om het gemeentelijk onderwijs van Opwijk-centrum uit te breiden, start met lessen. Ze is vandaag beschermd als monument.",
+      "certainty": "bevestigd",
+      "sources": [
+        {
+          "title": "Heemwandeling in Nijverseel (1997)",
+          "publisher": "Heemkring Opwijk-Mazenzele",
+          "url": "https://heemkringopwijk.net/HOM-alg/wan/1997.htm",
+          "accessed": "2026-12-10"
+        },
+        {
+          "title": "Beheersplan voormalige gemeentelijke jongensschool Nijverseel",
+          "publisher": "Agentschap Onroerend Erfgoed",
+          "url": "https://plannen.onroerenderfgoed.be/plannen/724/bestanden/4276",
+          "accessed": "2026-12-10"
+        }
+      ],
+      "place": "jongensschool"
+    },
+    {
+      "id": "kerk-1939",
+      "year": 1939,
+      "dateLabel": "30 juli 1939",
+      "title": "De kerk wordt ingewijd",
+      "text": "De Onze-Lieve-Vrouw Middelareskerk, naar plannen van de Opwijkse architect Paul Semal en gebouwd door aannemer Philemon Keppens, wordt plechtig ingewijd. Kostprijs: 260.531,48 frank.",
+      "certainty": "bevestigd",
+      "sources": [
+        {
+          "title": "Onze-Lieve-Vrouw Middelares Nijverseel: van kapelanie tot parochie",
+          "publisher": "Heemkring Opwijk-Mazenzele",
+          "url": "https://heemkringopwijk.net/HOM-alg/hb/nijverseel.htm",
+          "accessed": "2026-12-10"
+        },
+        {
+          "title": "Onze-Lieve-Vrouw Middelareskerk (Nijverseel)",
+          "publisher": "Wikipedia (nl)",
+          "url": "https://nl.wikipedia.org/wiki/Onze-Lieve-Vrouw_Middelareskerk_(Nijverseel)",
+          "accessed": "2026-12-10"
+        }
+      ],
+      "place": "kerk"
+    },
+    {
+      "id": "kapelaanswoning-1952",
+      "year": 1952,
+      "dateLabel": "1952",
+      "title": "De kapelaanswoning, twaalf jaar later",
+      "text": "Al in 1940 besliste de kerkfabriek tot de bouw, maar de oorlog en wijzigingen aan het bestek stelden alles uit. Datzelfde jaar wordt ook de Nijverseelstraat grondig vernieuwd.",
+      "certainty": "bevestigd",
+      "sources": [
+        {
+          "title": "Onze-Lieve-Vrouw Middelares Nijverseel: van kapelanie tot parochie",
+          "publisher": "Heemkring Opwijk-Mazenzele",
+          "url": "https://heemkringopwijk.net/HOM-alg/hb/nijverseel.htm",
+          "accessed": "2026-12-10"
+        },
+        {
+          "title": "Heemwandeling in Nijverseel (1997)",
+          "publisher": "Heemkring Opwijk-Mazenzele",
+          "url": "https://heemkringopwijk.net/HOM-alg/wan/1997.htm",
+          "accessed": "2026-12-10"
+        }
+      ],
+      "place": "kerk"
+    },
+    {
+      "id": "parochie-1958",
+      "year": 1958,
+      "dateLabel": "28 juli 1958",
+      "title": "Een eigen parochie",
+      "text": "Twintig jaar na de kapelanie wordt Nijverseel een zelfstandige parochie. Van Pevenage wordt pastoor.",
+      "certainty": "bevestigd",
+      "sources": [
+        {
+          "title": "Onze-Lieve-Vrouw Middelares Nijverseel: van kapelanie tot parochie",
+          "publisher": "Heemkring Opwijk-Mazenzele",
+          "url": "https://heemkringopwijk.net/HOM-alg/hb/nijverseel.htm",
+          "accessed": "2026-12-10"
+        }
+      ],
+      "place": "kerk"
+    },
+    {
+      "id": "familieheem-1968",
+      "year": 1968,
+      "dateLabel": "1968",
+      "title": "Familieheem in gebruik",
+      "text": "De parochiezaal Familieheem wordt in gebruik genomen. Daarvoor dienden de oude kleuterklassen als zaal.",
+      "certainty": "bevestigd",
+      "sources": [
+        {
+          "title": "Heemwandeling in Nijverseel (1997)",
+          "publisher": "Heemkring Opwijk-Mazenzele",
+          "url": "https://heemkringopwijk.net/HOM-alg/wan/1997.htm",
+          "accessed": "2026-12-10"
+        }
+      ],
+      "place": "familieheem"
+    },
+    {
+      "id": "bpa-1973",
+      "year": 1973,
+      "dateLabel": "22 juni 1973",
+      "title": "Een plan voor de kerkwijk",
+      "text": "De kerkwijk, waartoe de Kerseveldmeers hoort, wordt aangelegd volgens een bijzonder plan van aanleg (BPA nr. 7), herzien in 1984.",
+      "certainty": "bevestigd",
+      "sources": [
+        {
+          "title": "Heemwandeling in Nijverseel (1997)",
+          "publisher": "Heemkring Opwijk-Mazenzele",
+          "url": "https://heemkringopwijk.net/HOM-alg/wan/1997.htm",
+          "accessed": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "orgel-1979",
+      "year": 1979,
+      "dateLabel": "21 augustus 1979",
+      "title": "Het orgel wordt beschermd",
+      "text": "Het orgel in de kerk van Nijverseel wordt beschermd als monument. In augustus 2014 koopt de gemeente het van de kerkfabriek.",
+      "certainty": "bevestigd",
+      "sources": [
+        {
+          "title": "Besluit: bescherming orgel O.-L.-Vrouwekerk Nijverseel",
+          "publisher": "Agentschap Onroerend Erfgoed",
+          "url": "https://besluiten.onroerenderfgoed.be/besluiten/1275/bestanden/5144",
+          "accessed": "2026-12-10"
+        },
+        {
+          "title": "Openbaar onderzoek orgel Nijverseel",
+          "publisher": "Agentschap Onroerend Erfgoed",
+          "url": "https://openbareonderzoeken.onroerenderfgoed.be/openbareonderzoeken/292/bijlagen/1244",
+          "accessed": "2026-12-10"
+        }
+      ],
+      "place": "kerk"
+    },
+    {
+      "id": "luchtfoto-1979",
+      "year": 1985,
+      "dateLabel": "1979–1990",
+      "title": "Kaartmoment: luchtfoto 1979–1990",
+      "text": "De nieuwe kerkwijk volgens het plan van 1973: hoeveel huizen staan er al langs de Kerseveldmeers?",
+      "certainty": "kaart",
+      "sources": [
+        {
+          "title": "Orthofotomozaïek, kleinschalig, zomeropnamen (WMS)",
+          "publisher": "Digitaal Vlaanderen",
+          "url": "https://www.vlaanderen.be/datavindplaats/catalogus/orthofotomozaiek-kleinschalig-zomeropnamen",
+          "accessed": "2026-12-10"
+        }
+      ],
+      "type": "kaart",
+      "layer": "okz79"
+    },
+    {
+      "id": "rup-2007",
+      "year": 2007,
+      "dateLabel": "25 oktober 2007",
+      "title": "RUP Nijverseel",
+      "text": "De gemeenteraad keurt een ruimtelijk uitvoeringsplan voor Nijverseel goed, met een zone voor de woonkern en voor gemeenschapsvoorzieningen. Herzien in 2012.",
+      "certainty": "bevestigd",
+      "sources": [
+        {
+          "title": "Beheersplan voormalige gemeentelijke jongensschool Nijverseel",
+          "publisher": "Agentschap Onroerend Erfgoed",
+          "url": "https://plannen.onroerenderfgoed.be/plannen/724/bestanden/4276",
+          "accessed": "2026-12-10"
+        },
+        {
+          "title": "RUP Nijverseel – beperkte herziening (grafisch plan)",
+          "publisher": "Gemeente Opwijk",
+          "url": "https://opwijk.be/nijverseel-herz-2012pdf",
+          "accessed": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "orgel-verhuis",
+      "year": 2022,
+      "dateLabel": "rond 2022",
+      "title": "Het orgel verhuist terug",
+      "text": "Het orgel was oorspronkelijk gemaakt voor de Sint-Pieterskerk, en de akoestiek in Nijverseel was er niet naar. Met een aanpassing van de bescherming kan het daarheen verhuizen. Het exacte jaar van de verhuis vond ik nog niet.",
+      "certainty": "onzeker",
+      "sources": [
+        {
+          "title": "Besluit: wijziging bescherming orgel O.-L.-Vrouwekerk",
+          "publisher": "Agentschap Onroerend Erfgoed",
+          "url": "https://besluiten.onroerenderfgoed.be/besluiten/14952/bestanden/30370",
+          "accessed": "2026-12-10"
+        },
+        {
+          "title": "Besluit: opheffing bescherming orgel na verplaatsing",
+          "publisher": "Agentschap Onroerend Erfgoed",
+          "url": "https://besluiten.onroerenderfgoed.be/besluiten/15326/bestanden/35324",
+          "accessed": "2026-12-10"
+        }
+      ],
+      "place": "kerk"
+    },
+    {
+      "id": "familieheem-vzw-2025",
+      "year": 2025,
+      "dateLabel": "december 2025",
+      "title": "Een nieuwe vzw voor Familieheem",
+      "text": "Op 19 december 2025 wordt de vzw Familieheem opgericht, met zetel in Kerseveldmeers 2, om de zaal uit te baten.",
+      "certainty": "bevestigd",
+      "sources": [
+        {
+          "title": "Familieheem (KBO 1031.968.548)",
+          "publisher": "Busibee, op basis van KBO-gegevens",
+          "url": "https://busibee.be/en/1031968548-familieheem",
+          "accessed": "2026-12-10"
+        }
+      ],
+      "place": "familieheem"
+    }
+  ],
+  "openQuestions": [
+    "Wie bouwde Familieheem, en wie baatte het uit tussen 1968 en 2025?",
+    "Sinds wanneer bestaat de straatnaam Kerseveldmeers, en waarom 'meers' terwijl de heemkring het echte toponiem 'Kersveld' noemt?",
+    "Wie schonk het perceel langs de Nijverseelstraat voor de hulpkapel (1936)?",
+    "Naar welke Sint-Pieterskerk ging het orgel precies (Mazenzele?), en in welk jaar?",
+    "Waar lag de halte Nijverseel van het Leireken?"
+  ],
+  "links": [
+    {
+      "title": "Heemkring Opwijk-Mazenzele: heemwandeling Nijverseel",
+      "url": "https://heemkringopwijk.net/HOM-alg/wan/1997.htm"
+    },
+    {
+      "title": "Wikimedia Commons: categorie Opwijk",
+      "url": "https://commons.wikimedia.org/wiki/Category:Opwijk"
+    },
+    {
+      "title": "Beeldbank Onroerend Erfgoed",
+      "url": "https://beeldbank.onroerenderfgoed.be/"
+    }
+  ],
+  "subtitle": "Gehucht van Opwijk · referentiestraat: Kerseveldmeers (ook Kerseveldmeersch)"
+}
