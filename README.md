@@ -38,6 +38,7 @@ Coördinaten en tracés worden in de browser bewaard (localStorage). Er staat du
 | `type` | `kaart` voor een kaartmoment, anders leeg |
 | `layer` | optioneel, id uit `layers.json` die bij deze gebeurtenis hoort |
 | `place` | optioneel, sleutel uit `places` (straat + huisnummer) |
+| `places.*.latlon` | optioneel, `[lat, lon]` voor een plek zonder huisnummer (kapel, kruispunt) |
 | `certainty` | `bevestigd`, `onzeker` of `kaart` |
 | `sources` | **verplicht**, minstens één bron met `title`, `publisher`, `url` en `accessed` |
 

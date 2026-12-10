@@ -97,9 +97,9 @@
   async function placeMarkers(s) {
     for (const [id, p] of Object.entries(s.places || {})) {
       try {
-        const ll = await geocode(p, s.municipality);
+        const ll = p.latlon || await geocode(p, s.municipality);
         state.coords[id] = ll;
-        const label = p.label + ' — ' + p.street + ' ' + p.number + (p.approximate ? ' (benaderd)' : '');
+        const label = p.label + (p.street ? ' — ' + p.street + (p.number ? ' ' + p.number : '') : '') + (p.approximate ? ' (benaderd)' : '');
         state.markers[id] = L.marker(ll, { icon: pinIcon(false), title: label }).addTo(map).bindPopup(label.replace(/[&<>"']/g, (c) => '&#' + c.charCodeAt(0) + ';'));
       } catch (e) { console.warn('Adres niet gevonden', p, e); }
     }
