@@ -34,6 +34,13 @@
       "label": "Woonzorgcentrum 't Meiland (aan het einde van de Terbiest)",
       "street": "Schurhoven",
       "number": "74"
+    },
+    "kapel-zeven-lindekes": {
+      "label": "Kapel 'van de zeven lindekes' (volksnaam)",
+      "street": "Terbiest",
+      "number": "157",
+      "approximate": true,
+      "note": "Ligging volgens lokale kennis: bij Terbiest 157/165, helemaal op het einde van de weg."
     }
   },
   "events": [
@@ -500,7 +507,7 @@
     }
   ],
   "openQuestions": [
-    "De 'kapel van de zeven lindekes': zo heet ze in de volksmond. Waar staat ze precies (huisnummer of kruispunt), wat is de officiële naam en hoe oud is ze? In de Inventaris Onroerend Erfgoed en op het web vond ik ze nog niet onder die naam.",
+    "De 'kapel van de zeven lindekes' (volksnaam), bij Terbiest 157/165 op het einde van de weg: wat is de officiële naam of de heilige, en hoe oud is ze? Onder de volksnaam staat ze niet in de Inventaris Onroerend Erfgoed. Kijk op de Ferrariskaart en de Atlas der Buurtwegen of er op die plek al een kapel of een groepje bomen staat.",
     "Wanneer werd 'Terbiestweg' omgedoopt tot 'Terbiest', en kreeg de weg toen ook nieuwe huisnummers? In 1981 lag het kasteel nog op Terbiestweg 26; vandaag zit het rond nummer 104–108.",
     "Hoe kruist de N718 de Terbiest: met een brug, een tunnel of helemaal niet? Te controleren op de luchtfoto's en het huidige tracé.",
     "Het industrieterrein aan de kant van Sint-Truiden: welk terrein is dat precies, en sinds wanneer? Er is een nieuw kmo-park 'Ter Biest' bij de Hasseltsesteenweg/N80, maar of dat het bedoelde terrein is, moet nog blijken.",
